@@ -1,0 +1,58 @@
+{
+  "acceptance_trace_alpha": 0.8482142857142857,
+  "backhaul_gbps": 10,
+  "cache_70B_gib": 160,
+  "cache_8B_gib": 64,
+  "cases": [
+    "accept_iid",
+    "accept_trace",
+    "crowded_64",
+    "crowded_unbounded",
+    "70B_nominal"
+  ],
+  "crowded_pax_per_train": 80,
+  "nominal_70B_slo_ms": 107.95,
+  "nominal_pax_per_train": 20,
+  "online_alpha": true,
+  "other_seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+  ],
+  "payload": "light",
+  "policies": [
+    "GRASP",
+    "Pallas-Matched",
+    "SoftHO-Matched"
+  ],
+  "prefill_caps": {
+    "GRASP": 128,
+    "Pallas-Matched": 512,
+    "SoftHO-Matched": 128
+  },
+  "primary_8B_slo_ms": 49.98,
+  "scope": "Descriptive supplement. No p tests/no new primary claims.",
+  "sha256": {
+    "acceptance_profiles.json": "fa25a3285fe9f1ebadafaa7c2f1a25f9ae18d820a2255377080345aecc11f0f1",
+    "experiment_utils.py": "9221eef2a9bce9d5fa4c71d26b907b0e8685c7ffbacb2b31bd4ebd91ee3fb49a",
+    "forward_core.py": "e33f1fa911d9aba4c335104ebbae9721aee26ec2d8addb2db3b0aeec221cf4fc",
+    "grasp_core.py": "e46e00a37187610f46e59cb56e2ee3ec29139579123784905d57336059cc3b6e",
+    "memory_core.py": "d57d016c49bf566568d1db4f378a0f674efa305dc27e3de219daaeab8093cedf",
+    "robustness.py": "e3fb556523cc19e8a657ab517398e7741205685bd31e8a0c8841372dcb20b616"
+  },
+  "trace_gamma_max": 8,
+  "trace_seeds": [
+    300,
+    301,
+    302,
+    303,
+    304
+  ]
+}

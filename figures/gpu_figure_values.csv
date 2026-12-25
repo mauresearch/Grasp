@@ -1,0 +1,19 @@
+﻿Profile,Policy,Response (s),Stall (s),TPOT (ms),Slow iter. (%),Complete (%)
+fast,GRASP,14.14,0.168,30.05,1.6,100.0
+fast,Pallas-M,14.58,0.511,28.15,2.7,100.0
+fast,SoftHO-M,14.98,0.191,36.22,1.2,100.0
+nominal,GRASP,15.76,0.211,42.35,20.7,100.0
+nominal,Pallas-M,16.31,0.889,42.53,16.2,100.0
+nominal,SoftHO-M,17.23,0.233,48.18,18.1,100.0
+uniform slow,GRASP,17.77,0.247,48.24,34.0,100.0
+uniform slow,Pallas-M,23.67,6.930,53.19,35.8,100.0
+uniform slow,SoftHO-M,19.03,0.261,53.15,64.8,100.0
+prefill 2.5x,GRASP,16.38,0.233,42.47,19.6,100.0
+prefill 2.5x,Pallas-M,21.42,4.855,46.87,15.1,100.0
+prefill 2.5x,SoftHO-M,18.55,0.257,51.69,50.4,100.0
+prefill 6.5x,GRASP,17.94,0.331,45.90,14.6,100.0
+prefill 6.5x,Pallas-M,27.77,9.853,50.51,13.8,100.0
+prefill 6.5x,SoftHO-M,19.98,0.339,52.57,23.4,100.0
+mixed stress,GRASP,28.49,0.421,59.76,100.0,100.0
+mixed stress,Pallas-M,23.41,4.411,58.84,100.0,85.5
+mixed stress,SoftHO-M,28.60,0.418,59.69,100.0,100.0

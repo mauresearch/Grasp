@@ -1,0 +1,229 @@
+{
+  "description": "Recorded numerical data copied from the reproducibility archive; not rerun for this release. Original manifests preserved below. Updated release manifest source hashes identify the reorganized implementation, not the source files used to produce archived data.",
+  "hardware_metadata": "Absolute local model-cache path replaced with model-cache/ where present; numerical records unchanged.",
+  "original_manifests": {
+    "gpu_sensitivity": {
+      "backhaul_gbps": 10,
+      "cache_gib": 64,
+      "coefficient_order": [
+        "A_ITER",
+        "B_TOK",
+        "B_CTX",
+        "B_PF"
+      ],
+      "fixed_theta_slo_ms": 49.98,
+      "mobility": "causal",
+      "passengers_per_train": 20,
+      "payload": "light",
+      "policies": [
+        "GRASP",
+        "Pallas-Matched",
+        "SoftHO-Matched"
+      ],
+      "prefill_caps": {
+        "GRASP": 128,
+        "Pallas-Matched": 512,
+        "SoftHO-Matched": 128
+      },
+      "profiles": {
+        "fast": [
+          0.75,
+          0.75,
+          0.75,
+          0.75
+        ],
+        "mixed_stress": [
+          1.5,
+          1.5,
+          3.5,
+          2.5
+        ],
+        "nominal": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "prefill_2.5x": [
+          1.0,
+          1.0,
+          1.0,
+          2.5
+        ],
+        "prefill_6.5x": [
+          1.0,
+          1.0,
+          1.0,
+          6.5
+        ],
+        "uniform_slow": [
+          1.25,
+          1.25,
+          1.25,
+          1.25
+        ]
+      },
+      "scope": "3-seed descriptive sensitivity; not direct calibration. Unchanged draft time and acceptance. No retuning within sensitivity sweep.",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "primary": {
+      "acceptance": "IID nominal 0.8",
+      "backhaul_gbps": 10.0,
+      "cache_gib": 64,
+      "family": "12 paired tests: 2 scenarios x 2 matched baselines x 3 outcomes",
+      "model": "8B",
+      "pax_per_train": 20,
+      "payload": "light",
+      "policies": [
+        "GRASP",
+        "Pallas-Matched",
+        "SoftHO-Matched"
+      ],
+      "prefill_caps": {
+        "GRASP": 128,
+        "Pallas-Matched": 512,
+        "SoftHO-Matched": 128
+      },
+      "primary_metrics": [
+        "resp_ho",
+        "stall_ho",
+        "tpot_burst"
+      ],
+      "scenarios": {
+        "combined": {
+          "INT_JITTER": 0.5,
+          "MOBILITY_MODE": "causal",
+          "RTT_JITTER": 0.5,
+          "TRAIN_DWELL_JITTER": 0.45,
+          "TRAIN_SKIP": 1
+        },
+        "nominal": {
+          "MOBILITY_MODE": "causal"
+        }
+      },
+      "scope": "All seeds; conditional latency with outcome counts; no significance claim if incomplete/rejected requests or nonfinite latency for a comparison",
+      "seeds": [
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229
+      ],
+      "source_sha256": {
+        "experiment_utils.py": "9221eef2a9bce9d5fa4c71d26b907b0e8685c7ffbacb2b31bd4ebd91ee3fb49a",
+        "forward_core.py": "cdbdcf80e3b8cd383fc4fb687a263cc561a54baecbab87e5ce11d80645e6d88c",
+        "grasp_core.py": "e46e00a37187610f46e59cb56e2ee3ec29139579123784905d57336059cc3b6e",
+        "memory_core.py": "d57d016c49bf566568d1db4f378a0f674efa305dc27e3de219daaeab8093cedf",
+        "primary_comparison.py": "4f1c73800cb2f50f1bbe9e82e36e10debdc1186e0327ab91bcb29c417ff89fb2"
+      },
+      "target_ms": 49.98
+    },
+    "robustness": {
+      "acceptance_trace_alpha": 0.8482142857142857,
+      "backhaul_gbps": 10,
+      "cache_70B_gib": 160,
+      "cache_8B_gib": 64,
+      "cases": [
+        "accept_iid",
+        "accept_trace",
+        "crowded_64",
+        "crowded_unbounded",
+        "70B_nominal"
+      ],
+      "crowded_pax_per_train": 80,
+      "nominal_70B_slo_ms": 107.95,
+      "nominal_pax_per_train": 20,
+      "online_alpha": true,
+      "other_seeds": [
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309
+      ],
+      "payload": "light",
+      "policies": [
+        "GRASP",
+        "Pallas-Matched",
+        "SoftHO-Matched"
+      ],
+      "prefill_caps": {
+        "GRASP": 128,
+        "Pallas-Matched": 512,
+        "SoftHO-Matched": 128
+      },
+      "primary_8B_slo_ms": 49.98,
+      "scope": "Descriptive supplement. No p tests/no new primary claims.",
+      "sha256": {
+        "acceptance_profiles.json": "fa25a3285fe9f1ebadafaa7c2f1a25f9ae18d820a2255377080345aecc11f0f1",
+        "experiment_utils.py": "9221eef2a9bce9d5fa4c71d26b907b0e8685c7ffbacb2b31bd4ebd91ee3fb49a",
+        "forward_core.py": "cdbdcf80e3b8cd383fc4fb687a263cc561a54baecbab87e5ce11d80645e6d88c",
+        "grasp_core.py": "e46e00a37187610f46e59cb56e2ee3ec29139579123784905d57336059cc3b6e",
+        "memory_core.py": "d57d016c49bf566568d1db4f378a0f674efa305dc27e3de219daaeab8093cedf",
+        "robustness.py": "e3fb556523cc19e8a657ab517398e7741205685bd31e8a0c8841372dcb20b616"
+      },
+      "trace_gamma_max": 8,
+      "trace_seeds": [
+        300,
+        301,
+        302,
+        303,
+        304
+      ]
+    }
+  },
+  "recorded_csv_sha256": {
+    "results/calibration/calibration_raw.csv": "43e703d4e92a92d1b76cae8358f40a7d41a33a81b2a1a78f4c1def66ae5f69d8",
+    "results/calibration/calibration_summary.csv": "2d905345cc77a737a08db9dc56abad34495ea8b6805299ffd4c4b50a20651fe3",
+    "results/crowded_reference/arrivals.csv": "9c6ff3e3ab1ed251d06971c606b913f1523303fbca559cd12ec42757b4402d58",
+    "results/crowded_reference/raw.csv": "cae2538fffb78f617439b50662ea9147eab22f903d0341dc7c5c5b6601e33ffa",
+    "results/crowded_reference/servers.csv": "66521c2a5e5a1e59ee9b686c629dd6229cc802e1c1a6da69df6799c9f3d57af9",
+    "results/crowded_reference/summary.csv": "911ee41767716c2e6f9e66276db6c06a9f1594f69b9be4fedf5b9d6f314a8d2a",
+    "results/forwarding/raw.csv": "4b145b314910cbf03b7f1e3e0212042879874a4a14e66421755d1447057a7f00",
+    "results/forwarding/summary.csv": "3615471063604cca0b069c5db47f0b6c6f3162d9803e62de2358de309fbb06c7",
+    "results/gpu_sensitivity/comparisons.csv": "b80a6436272a61217b513e7632d2bd5580ad1b8406126fd7f9dd9266d8786b81",
+    "results/gpu_sensitivity/raw.csv": "fb5ac44eedaa1efe718c82985f3b20c21d35d773b872db5360f63f1c63f33631",
+    "results/gpu_sensitivity/summary.csv": "a1b7b1cf773406eb945919b1f90a9a85acd7057ea6cf2cb3a8740cb72c277c90",
+    "results/primary/comparisons.csv": "b29a545bb91df18a77691e74dbfa65bd1a8bb504cd5055771ea4afe0b012592c",
+    "results/primary/raw.csv": "1dfbe26df308f37d31e83c6d603a725f56a0bdc7e7fd921a7d118da20d432a93",
+    "results/primary/summary.csv": "a0586276abc5c46004b5448eebdbf975d095608389e85e5d2c09ed9661d0c5d7",
+    "results/robustness/arrival_windows.csv": "aca38ac1a65b5badfcba13e65ce6f1c6d3b373cf0b796446cda3b75505a2c697",
+    "results/robustness/raw.csv": "85e79c78841feed82b248e7afc39fdc710d08fa5203f8d958c6b1fcfca09d10a",
+    "results/robustness/server_metrics.csv": "7587b9a499f91fc659e1c28b73655b2cc4ab0914a3d3f3c1a7533e30c1f429e8",
+    "results/robustness/summary.csv": "1ca3ea92be4d8de9957ce5e8f03b39b41160a31044e1d9b085b9b4c3cc1f5790"
+  }
+}

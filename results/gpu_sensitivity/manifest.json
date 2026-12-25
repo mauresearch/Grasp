@@ -1,0 +1,68 @@
+{
+  "profiles": {
+    "fast": [
+      0.75,
+      0.75,
+      0.75,
+      0.75
+    ],
+    "nominal": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "uniform_slow": [
+      1.25,
+      1.25,
+      1.25,
+      1.25
+    ],
+    "prefill_2.5x": [
+      1.0,
+      1.0,
+      1.0,
+      2.5
+    ],
+    "prefill_6.5x": [
+      1.0,
+      1.0,
+      1.0,
+      6.5
+    ],
+    "mixed_stress": [
+      1.5,
+      1.5,
+      3.5,
+      2.5
+    ]
+  },
+  "coefficient_order": [
+    "A_ITER",
+    "B_TOK",
+    "B_CTX",
+    "B_PF"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "policies": [
+    "GRASP",
+    "Pallas-Matched",
+    "SoftHO-Matched"
+  ],
+  "prefill_caps": {
+    "GRASP": 128,
+    "Pallas-Matched": 512,
+    "SoftHO-Matched": 128
+  },
+  "fixed_theta_slo_ms": 49.98,
+  "cache_gib": 64,
+  "passengers_per_train": 20,
+  "backhaul_gbps": 10,
+  "payload": "light",
+  "mobility": "causal",
+  "scope": "3-seed descriptive sensitivity; not direct calibration. Unchanged draft time and acceptance. No retuning within sensitivity sweep."
+}

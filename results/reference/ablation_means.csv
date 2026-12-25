@@ -1,0 +1,8 @@
+﻿Removed component,Nominal,Heavy,Heterogeneous
+Soft handover,−0.17 / +0.8 / +1,+15.80 / +8.0 / +41,+14.61 / +7.9 / +50
+Route prediction,+1.73 / +10.5 / +7,+2.09 / +7.4 / +70,+1.14 / +10.5 / +69
+Lookahead (next cell only),−0.05 / +0.4 / +2,+0.74 / +0.2 / +17,+1.70 / +0.4 / +24
+SLO guard,−0.12 / −1.5 / +5,+0.22 / +4.4 / +24,+0.57 / +3.4 / +48
+Adaptive draft length,+0.38 / +0.0 / −2,+0.45 / +0.4 / −2,−0.24 / +0.5 / +3
+Switching rule,−0.09 / +0.1 / +1,+0.36 / −0.0 / +1,+0.14 / +0.3 / +0
+Benefit-weighted backhaul,−0.00 / −0.1 / −0,+0.12 / +0.1 / −1,+0.15 / −0.0 / −0

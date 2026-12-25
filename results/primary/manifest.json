@@ -1,0 +1,77 @@
+{
+  "acceptance": "IID nominal 0.8",
+  "backhaul_gbps": 10.0,
+  "cache_gib": 64,
+  "family": "12 paired tests: 2 scenarios x 2 matched baselines x 3 outcomes",
+  "model": "8B",
+  "pax_per_train": 20,
+  "payload": "light",
+  "policies": [
+    "GRASP",
+    "Pallas-Matched",
+    "SoftHO-Matched"
+  ],
+  "prefill_caps": {
+    "GRASP": 128,
+    "Pallas-Matched": 512,
+    "SoftHO-Matched": 128
+  },
+  "primary_metrics": [
+    "resp_ho",
+    "stall_ho",
+    "tpot_burst"
+  ],
+  "scenarios": {
+    "combined": {
+      "INT_JITTER": 0.5,
+      "MOBILITY_MODE": "causal",
+      "RTT_JITTER": 0.5,
+      "TRAIN_DWELL_JITTER": 0.45,
+      "TRAIN_SKIP": 1
+    },
+    "nominal": {
+      "MOBILITY_MODE": "causal"
+    }
+  },
+  "scope": "All seeds; conditional latency with outcome counts; no significance claim if incomplete/rejected requests or nonfinite latency for a comparison",
+  "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229
+  ],
+  "source_sha256": {
+    "experiment_utils.py": "9221eef2a9bce9d5fa4c71d26b907b0e8685c7ffbacb2b31bd4ebd91ee3fb49a",
+    "forward_core.py": "e33f1fa911d9aba4c335104ebbae9721aee26ec2d8addb2db3b0aeec221cf4fc",
+    "grasp_core.py": "e46e00a37187610f46e59cb56e2ee3ec29139579123784905d57336059cc3b6e",
+    "memory_core.py": "d57d016c49bf566568d1db4f378a0f674efa305dc27e3de219daaeab8093cedf",
+    "primary_comparison.py": "4f1c73800cb2f50f1bbe9e82e36e10debdc1186e0327ab91bcb29c417ff89fb2"
+  },
+  "target_ms": 49.98
+}

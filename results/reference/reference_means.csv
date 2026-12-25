@@ -1,0 +1,7 @@
+﻿Scheme,Response (s),P95 (s),Stall (s),Arrival TPOT (ms),Unverified (%),Transfer GB
+HardHO-AD,51.24,123.5,14.57,30.5,0.0,257
+ctHO-SD,26.14,51.5,9.11,82.8,0.0,176
+Lossy draft fallback,11.08,24.0,0.56,91.0,44.1,219
+Pallas-SD,16.81,35.4,0.63,39.5,0.0,186
+SoftHO-SD,17.52,36.7,0.240,87.2,0.0,191
+GRASP,16.17,33.7,0.220,40.6,0.0,183
